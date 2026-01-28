@@ -33,13 +33,13 @@ export function SolutionSection() {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">
+            <span className="text-base font-semibold text-primary uppercase tracking-wider">
               The Solution
             </span>
-            <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground text-balance">
+            <h2 className="mt-4 text-4xl sm:text-5xl font-bold text-foreground text-balance">
               LetaaX Makes It Simple
             </h2>
-            <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
+            <p className="mt-6 text-xl text-muted-foreground leading-relaxed">
               We bridge the gap between you and trusted typing centers, making government 
               documentation services accessible, transparent, and hassle-free.
             </p>
@@ -54,14 +54,14 @@ export function SolutionSection() {
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   className="flex gap-4"
                 >
-                  <div className="flex-shrink-0 w-12 h-12 rounded-lg bg-secondary flex items-center justify-center">
-                    <solution.icon className="w-6 h-6 text-primary" />
+                  <div className="flex-shrink-0 w-14 h-14 rounded-lg bg-secondary flex items-center justify-center">
+                    <solution.icon className="w-7 h-7 text-primary" />
                   </div>
                   <div>
-                    <h3 className="text-lg font-semibold text-foreground">
+                    <h3 className="text-xl font-semibold text-foreground">
                       {solution.title}
                     </h3>
-                    <p className="mt-1 text-muted-foreground">
+                    <p className="mt-2 text-lg text-muted-foreground">
                       {solution.description}
                     </p>
                   </div>
@@ -84,28 +84,28 @@ export function SolutionSection() {
               <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/10 rounded-full translate-y-1/2 -translate-x-1/2" />
               
               <div className="relative">
-                <div className="text-sm font-medium text-white/80 uppercase tracking-wider">
+                <div className="text-base font-medium text-white/80 uppercase tracking-wider">
                   Why Choose LetaaX?
                 </div>
-                <h3 className="mt-4 text-2xl lg:text-3xl font-bold text-balance">
+                <h3 className="mt-4 text-3xl lg:text-4xl font-bold text-balance">
                   Trusted by hundreds of expats and businesses in Dubai
                 </h3>
-                <div className="mt-8 grid grid-cols-2 gap-6">
+                <div className="mt-10 grid grid-cols-2 gap-8">
                   <div>
-                    <div className="text-3xl lg:text-4xl font-bold text-[#C9A24D]">50+</div>
-                    <div className="mt-1 text-sm text-white/80">Verified Centers</div>
+                    <div className="text-4xl lg:text-5xl font-bold text-[#C9A24D]">50+</div>
+                    <div className="mt-2 text-base text-white/80">Verified Centers</div>
                   </div>
                   <div>
-                    <div className="text-3xl lg:text-4xl font-bold text-[#C9A24D]">500+</div>
-                    <div className="mt-1 text-sm text-white/80">Happy Customers</div>
+                    <div className="text-4xl lg:text-5xl font-bold text-[#C9A24D]">500+</div>
+                    <div className="mt-2 text-base text-white/80">Happy Customers</div>
                   </div>
                   <div>
-                    <div className="text-3xl lg:text-4xl font-bold text-[#C9A24D]">24/7</div>
-                    <div className="mt-1 text-sm text-white/80">Support Available</div>
+                    <div className="text-4xl lg:text-5xl font-bold text-[#C9A24D]">24/7</div>
+                    <div className="mt-2 text-base text-white/80">Support Available</div>
                   </div>
                   <div>
-                    <div className="text-3xl lg:text-4xl font-bold text-[#C9A24D]">100%</div>
-                    <div className="mt-1 text-sm text-white/80">Transparency</div>
+                    <div className="text-4xl lg:text-5xl font-bold text-[#C9A24D]">100%</div>
+                    <div className="mt-2 text-base text-white/80">Transparency</div>
                   </div>
                 </div>
               </div>

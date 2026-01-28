@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react"
 import { ArabicPattern } from "@/components/arabic-pattern"
 
 export function CTASection() {
-  const whatsappLink = "https://wa.me/971500000000?text=Hi%20LetaaX%2C%20I%27d%20like%20to%20apply%20for%20a%20typing%20service."
+  const whatsappLink = "https://wa.me/918089922373?text=Hi%20LetaaX%2C%20I%27d%20like%20to%20apply%20for%20a%20typing%20service."
 
   return (
     <section className="py-20 lg:py-28 bg-gradient-to-br from-primary to-[#0B5E46] relative overflow-hidden">
