@@ -40,7 +40,7 @@ The platform enables organizations to:
 
 ## 🏗 Project Structure
 
-```
+\`\`\`
 Letaax-app/
 |
 |-- public/          # Static assets
@@ -52,7 +52,7 @@ Letaax-app/
 |
 |-- package.json
 `-- README.md
-```
+\`\`\`
 
 ---
 
@@ -62,24 +62,24 @@ Follow these steps to set up the project on your local machine for development a
 
 ### 1. Clone the Repository
 
-```bash
+\`\`\`bash
 git clone https://github.com/codeWithMuze/Letaax-app.git
 cd Letaax-app
-```
+\`\`\`
 
 ### 2. Install Dependencies
 
 Make sure you have **Node.js (v18 or later recommended)** installed.
 
-```bash
+\`\`\`bash
 npm install
-```
+\`\`\`
 
 ### 3. Start the Development Server
 
-```bash
+\`\`\`bash
 npm run dev
-```
+\`\`\`
 
 ### 4. Open in Browser
 
@@ -99,9 +99,9 @@ We welcome contributions that improve the platform’s performance, usability, a
 
 1. Fork the repository  
 2. Create a feature branch  
-   ```bash
+   \`\`\`bash
    git checkout -b feature/your-feature-name
-   ```
+   \`\`\`
 3. Commit your changes with a clear message  
 4. Push to your fork  
 5. Open a Pull Request to the `main` branch  
