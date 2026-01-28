@@ -39,6 +39,7 @@ The platform enables organizations to:
 ---
 
 ## 🏗 Project Structure
+\`\`\`
 Letaax-app/
 │
 ├── public/          # Static assets
@@ -50,7 +51,7 @@ Letaax-app/
 │
 ├── package.json
 └── README.md
-
+\`\`\`
 ---
 
 
