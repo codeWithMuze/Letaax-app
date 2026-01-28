@@ -33,13 +33,13 @@ export function TrustSection() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <span className="text-sm font-semibold text-primary uppercase tracking-wider">
+          <span className="text-base font-semibold text-primary uppercase tracking-wider">
             Why Trust Us
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground text-balance">
+          <h2 className="mt-4 text-4xl sm:text-5xl font-bold text-foreground text-balance">
             Built on Trust & Transparency
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="mt-6 text-xl text-muted-foreground max-w-2xl mx-auto">
             LetaaX is committed to providing a trustworthy platform that prioritizes 
             your interests and ensures quality service delivery.
           </p>
@@ -56,13 +56,13 @@ export function TrustSection() {
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className="text-center"
             >
-              <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-secondary mb-6">
-                <point.icon className="w-8 h-8 text-primary" />
+              <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-secondary mb-8">
+                <point.icon className="w-10 h-10 text-primary" />
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-3">
+              <h3 className="text-2xl font-semibold text-foreground mb-4">
                 {point.title}
               </h3>
-              <p className="text-muted-foreground leading-relaxed">
+              <p className="text-lg text-muted-foreground leading-relaxed">
                 {point.description}
               </p>
             </motion.div>
@@ -78,14 +78,14 @@ export function TrustSection() {
           className="mt-16 bg-secondary/50 rounded-xl p-6 lg:p-8 border border-border"
         >
           <div className="flex flex-col lg:flex-row items-start lg:items-center gap-4">
-            <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-              <ShieldCheck className="w-6 h-6 text-primary" />
+            <div className="flex-shrink-0 w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center">
+              <ShieldCheck className="w-7 h-7 text-primary" />
             </div>
             <div>
-              <h4 className="text-lg font-semibold text-foreground mb-1">
+              <h4 className="text-xl font-semibold text-foreground mb-2">
                 Important Disclosure
               </h4>
-              <p className="text-sm text-muted-foreground leading-relaxed">
+              <p className="text-base text-muted-foreground leading-relaxed">
                 LetaaX is a technology platform that connects users with licensed typing centers. 
                 We do not process government applications directly or guarantee government approvals. 
                 All services are provided by independent, licensed typing centers who are responsible 

@@ -71,13 +71,13 @@ export function ServicesSection() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <span className="text-sm font-semibold text-primary uppercase tracking-wider">
+          <span className="text-base font-semibold text-primary uppercase tracking-wider">
             Our Services
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground text-balance">
+          <h2 className="mt-4 text-4xl sm:text-5xl font-bold text-foreground text-balance">
             Comprehensive Typing Services
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="mt-6 text-xl text-muted-foreground max-w-2xl mx-auto">
             From visa applications to document attestation, LetaaX connects you with 
             typing centers that handle all your documentation needs.
           </p>
@@ -97,13 +97,13 @@ export function ServicesSection() {
               variants={itemVariants}
               className="group bg-background rounded-xl p-6 border border-border hover:border-primary/30 hover:shadow-lg transition-all duration-300"
             >
-              <div className="w-12 h-12 rounded-lg bg-secondary flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
-                <service.icon className="w-6 h-6 text-primary group-hover:text-primary-foreground transition-colors" />
+              <div className="w-14 h-14 rounded-lg bg-secondary flex items-center justify-center mb-5 group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
+                <service.icon className="w-7 h-7 text-primary group-hover:text-primary-foreground transition-colors" />
               </div>
-              <h3 className="text-lg font-semibold text-foreground mb-2">
+              <h3 className="text-xl font-semibold text-foreground mb-3">
                 {service.title}
               </h3>
-              <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+              <p className="text-base text-muted-foreground leading-relaxed mb-5">
                 {service.description}
               </p>
               <Link 
@@ -121,15 +121,15 @@ export function ServicesSection() {
             variants={itemVariants}
             className="bg-gradient-to-br from-primary to-[#0B5E46] rounded-xl p-6 text-white flex flex-col justify-center"
           >
-            <h3 className="text-xl font-semibold mb-2">
+            <h3 className="text-2xl font-semibold mb-3">
               Need a Different Service?
             </h3>
-            <p className="text-white/80 text-sm mb-6">
+            <p className="text-white/80 text-base mb-8">
               Contact us to discuss your specific requirements. Our network of typing centers can help with various documentation needs.
             </p>
             <Button variant="secondary" asChild className="w-fit">
               <a 
-                href="https://wa.me/971500000000?text=Hi%20LetaaX%2C%20I%20need%20help%20with%20a%20typing%20service."
+                href="https://wa.me/918089922373?text=Hi%20LetaaX%2C%20I%20need%20help%20with%20a%20typing%20service."
                 target="_blank" 
                 rel="noopener noreferrer"
               >

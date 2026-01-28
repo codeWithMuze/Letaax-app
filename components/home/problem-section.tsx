@@ -59,13 +59,13 @@ export function ProblemSection() {
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
-          <span className="text-sm font-semibold text-primary uppercase tracking-wider">
+          <span className="text-base font-semibold text-primary uppercase tracking-wider">
             The Challenge
           </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground text-balance">
+          <h2 className="mt-4 text-4xl sm:text-5xl font-bold text-foreground text-balance">
             Typing Services Shouldn&apos;t Be This Hard
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="mt-6 text-xl text-muted-foreground max-w-2xl mx-auto">
             Expats and residents in Dubai face common frustrations when dealing with typing centers and government services.
           </p>
         </motion.div>
@@ -84,13 +84,13 @@ export function ProblemSection() {
               variants={itemVariants}
               className="bg-background rounded-xl p-6 border border-border hover:border-primary/30 hover:shadow-lg transition-all duration-300"
             >
-              <div className="w-12 h-12 rounded-lg bg-destructive/10 flex items-center justify-center mb-4">
-                <problem.icon className="w-6 h-6 text-destructive" />
+              <div className="w-14 h-14 rounded-lg bg-destructive/10 flex items-center justify-center mb-5">
+                <problem.icon className="w-7 h-7 text-destructive" />
               </div>
-              <h3 className="text-lg font-semibold text-foreground mb-2">
+              <h3 className="text-xl font-semibold text-foreground mb-3">
                 {problem.title}
               </h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">
+              <p className="text-base text-muted-foreground leading-relaxed">
                 {problem.description}
               </p>
             </motion.div>
