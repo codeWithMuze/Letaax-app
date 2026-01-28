@@ -39,19 +39,17 @@ The platform enables organizations to:
 ---
 
 ## 🏗 Project Structure
-\`\`\`
 Letaax-app/
-│
-├── public/          # Static assets
-├── src/             # Application source code
-│   ├── components/  # Reusable UI components
-│   ├── pages/       # Application pages / routes
-│   ├── styles/      # Global styles
-│   └── utils/       # Helper functions
-│
-├── package.json
-└── README.md
-\`\`\`
+|
+|-- public/          # Static assets
+|-- src/             # Application source code
+|   |-- components/  # Reusable UI components
+|   |-- pages/       # Application pages / routes
+|   |-- styles/      # Global styles
+|   `-- utils/       # Helper functions
+|
+|-- package.json
+`-- README.md
 ---
 
 
